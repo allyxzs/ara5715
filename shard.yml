@@ -1,0 +1,10 @@
+name: ara5715
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Family Genealogy Planner — Local family genealogy planner with goals, tasks, deadlines and on-device reminders (ARA 5715, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5715:
+    main: src/main.cr
